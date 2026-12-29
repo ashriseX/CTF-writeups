@@ -1,0 +1,74 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
+endobj
+6 0 obj
+<<
+/Author (Abdul Saboor Hasan) /CreationDate (D:20261230015855+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261230015855+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (CTF write-up) /Title (Decrypt Bit Shift Flag) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 765
+>>
+stream
+Gatn"?Z2Df'ZJu$.F)EaW@g*khrD:"gI!'k#48BC%[b6L!JX=\8GhngQkH7_)Qi:X":<`Th"s1R*!'@#hhrLoRH%bq_$0B:>V_06$D6km9>aHm(bABZ)01%8P4KC>T,.q\%[g^[84k4l-m&E==>(_QV.6Wd`H*I_D.R,iVf;thGnpW6qV,ulIqXXQL*XLNo)5F*W1)GID3$?mWWr5-I)oC!mu>fZ6YF`,s$6R$/:UnLbZH?XGcnuGQMk&.<[C;2KV`CK&d%pF\;4Z"`i2+`J-eCtqP:k+nQ>Bl,p8q%5_;>o/O/NphffQs`aQP<Q,BV&[n"<mk^"d$b%'skU(]del5Z49.eM^__ch6qJV\<P/@N^WS=Po,a3r<":M%Qa]unO3@JO4'VD<jGVJX!,Tsl>Ng-X?_*d<'m0!X*)f3R:"6XcEf\?1L"]"p+KXd,s@IKrje\oXl#1koW!aA*0XVr8j6H'j[L/=`=f$cFi[d;1"nSn%J%U+L]?*G0Rg;+@aM%F8-5HcH6NZbn"@RhH%$ZD73IU$LtMQ.$K`]nM'e^Dn_%CT++`Fir)=7lG^I'a5%N7=2CZi-Nr+&LB$>2f=P5ET_L=j?1krm<%e+Z_tW'9$*R<qBV0sG,X4GaXE#G45'-`OEAnDV'VERr@3ZK8<)S3.g!GWds-E+n\DR3mC[$$A59A<5TcX?S=:.>Elod*Glu^lYh9n0a(E@o%/-L"&?hu^?\J<c1Mc@)YpC*UT=Rsu<h"F+i[GcsrW"]RV%*~>endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000883 00000 n 
+0000000942 00000 n 
+trailer
+<<
+/ID 
+[<1a6be6805b304c2dbf8b48f6de1b3c5f><1a6be6805b304c2dbf8b48f6de1b3c5f>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
+startxref
+1797
+%%EOF
